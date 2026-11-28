@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T22:41:46.335Z",
+  "updatedAt": "2026-11-28T21:42:04.254Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 123,
+    "releaseCount": 119,
     "genres": [
       "Rap",
       "Rock",
@@ -98,27 +98,11 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "itunes:6834062895",
-      "title": "Bush — non ci pensare",
-      "releaseDate": "2026-11-26",
-      "genre": "Rock",
-      "status": "New",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:3e9ce240-ab4c-4267-a343-dce37db0417f",
-      "title": "Billy Joel — Summer, Highland Falls (alternate acoustic version)",
-      "releaseDate": "2026-11-20",
-      "genre": "Rock",
-      "status": "New",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6835250277",
       "title": "Empire Of The Sun — Way To Go (Kolter Remix)",
       "releaseDate": "2026-11-20",
       "genre": "Alternative",
-      "status": "New",
+      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
@@ -126,14 +110,14 @@
       "title": "Empire Of The Sun — Way To Go (Kolter's Tripped Out Mix)",
       "releaseDate": "2026-11-20",
       "genre": "Alternative",
-      "status": "New",
+      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:83563aa0-19fa-4737-ae1f-ce42566cd604",
-      "title": "Polo G — Dope Spot",
+      "id": "musicbrainz:a805cf88-7b0a-437b-99a4-cfd5d097a01c",
+      "title": "Ella Langley — Here Then We're Gone",
       "releaseDate": "2026-11-13",
-      "genre": "Rap",
+      "genre": "Country",
       "status": "Already Dropped",
       "source": "MusicBrainz"
     },
@@ -144,14 +128,6 @@
       "genre": "Alternative",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:4d1de2e6-1f81-40bd-ad60-cc44c74844b1",
-      "title": "Vincent Mason — Something to Lose (live acoustic)",
-      "releaseDate": "2026-11-13",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6781405825",
@@ -180,14 +156,6 @@
     {
       "id": "itunes:6812412381",
       "title": "U2 — Go (Carnaval De Luz)",
-      "releaseDate": "2026-11-12",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6812412381",
-      "title": "U2 — If The World Is At War We Better Not Be",
       "releaseDate": "2026-11-12",
       "genre": "Alternative",
       "status": "Already Dropped",
@@ -242,14 +210,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "itunes:6786070473",
-      "title": "Asia — The Traveller (Into The Light)",
-      "releaseDate": "2026-11-06",
-      "genre": "Rock",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
       "id": "itunes:6829565454",
       "title": "Empire Of The Sun — Way To Go (Aaron Hibell Remix)",
       "releaseDate": "2026-11-06",
@@ -284,14 +244,6 @@
     {
       "id": "itunes:6801587846",
       "title": "George Michael — I Want Your Sex (Live in Paris, 1988)",
-      "releaseDate": "2026-11-06",
-      "genre": "Pop",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6801587846",
-      "title": "George Michael — I'm Your Man (Live in Paris, 1988)",
       "releaseDate": "2026-11-06",
       "genre": "Pop",
       "status": "Already Dropped",
@@ -474,6 +426,22 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:2bea6396-95e0-4428-95c1-992233a7de75",
+      "title": "Baby Smoove — Late Night Special",
+      "releaseDate": "2026-10-22",
+      "genre": "Rap",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
+      "id": "musicbrainz:904e9dfc-43b0-42e9-bb5b-7cc21154a015",
+      "title": "Baby Smoove — Love Need Me",
+      "releaseDate": "2026-10-22",
+      "genre": "Rap",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6818585067",
       "title": "Big Mountain — Vodoo",
       "releaseDate": "2026-10-16",
@@ -562,6 +530,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:6ad170e1-6f7e-4544-b80c-08aff7b772e1",
+      "title": "Gucci Mane — Against All Odds",
+      "releaseDate": "2026-10-16",
+      "genre": "Rap",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6822944288",
       "title": "Zach Bryan — Backwards",
       "releaseDate": "2026-10-16",
@@ -608,22 +584,6 @@
       "genre": "Americana",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:e118b621-fe4c-49a1-a3c4-4ad874dcfd24",
-      "title": "Pitbull — PITCOIN",
-      "releaseDate": "2026-10-09",
-      "genre": "Pop",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
-      "id": "musicbrainz:f00cafdb-ce0a-4b02-92cf-32f4a797895c",
-      "title": "Queen — Crazy Little Thing Called Love (live in Budapest)",
-      "releaseDate": "2026-10-09",
-      "genre": "Rock",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6818617894",
@@ -874,6 +834,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:ff392700-b455-4cee-ac99-885a67e396e9",
+      "title": "Flatland Cavalry — Cinnamon Sugar (It’s Love)",
+      "releaseDate": "2026-09-25",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "musicbrainz:0a5b790d-e2be-4397-b822-d7ca8117eae3",
       "title": "Marcus King — Blue",
       "releaseDate": "2026-09-25",
@@ -978,6 +946,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:fd46d891-5744-445c-b8dc-65e1dbb50061",
+      "title": "The Weeknd — ジ・アイドル",
+      "releaseDate": "2026-09-11",
+      "genre": "Pop",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6805913916",
       "title": "Cage the Elephant — Dying In Reverse",
       "releaseDate": "2026-09-10",
@@ -998,14 +974,6 @@
       "title": "Empire Of The Sun — DNA (Ian Asher Remix)",
       "releaseDate": "2026-09-04",
       "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6801587846",
-      "title": "George Michael — Father Figure (Live in Paris, 1988)",
-      "releaseDate": "2026-09-01",
-      "genre": "Pop",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     }
