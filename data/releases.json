@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:42:04.254Z",
+  "updatedAt": "2026-11-29T21:46:45.895Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 119,
+    "releaseCount": 115,
     "genres": [
       "Rap",
       "Rock",
@@ -98,6 +98,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:3e9ce240-ab4c-4267-a343-dce37db0417f",
+      "title": "Billy Joel — Summer, Highland Falls (alternate acoustic version)",
+      "releaseDate": "2026-11-20",
+      "genre": "Rock",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6835250277",
       "title": "Empire Of The Sun — Way To Go (Kolter Remix)",
       "releaseDate": "2026-11-20",
@@ -112,14 +120,6 @@
       "genre": "Alternative",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:a805cf88-7b0a-437b-99a4-cfd5d097a01c",
-      "title": "Ella Langley — Here Then We're Gone",
-      "releaseDate": "2026-11-13",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6812412381",
@@ -172,14 +172,6 @@
     {
       "id": "itunes:6812412381",
       "title": "U2 — Midnight Sunshine",
-      "releaseDate": "2026-11-12",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6812412381",
-      "title": "U2 — Superficiality",
       "releaseDate": "2026-11-12",
       "genre": "Alternative",
       "status": "Already Dropped",
@@ -370,14 +362,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:db8368b9-aa6a-4d67-b46b-713851ce4e53",
-      "title": "The Neighbourhood — Why'd You Have to Leave",
-      "releaseDate": "2026-11-06",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6824666469",
       "title": "The Neighbourhood — Why'd You Have To Leave?",
       "releaseDate": "2026-11-06",
@@ -395,7 +379,15 @@
     },
     {
       "id": "itunes:6792889537",
-      "title": "Queen — Under Pressure (Live in Budapest)",
+      "title": "Queen — Bohemian Rhapsody (Live in Budapest)",
+      "releaseDate": "2026-10-30",
+      "genre": "Rock",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6792889537",
+      "title": "Queen — We Are The Champions (Live in Budapest)",
       "releaseDate": "2026-10-30",
       "genre": "Rock",
       "status": "Already Dropped",
@@ -424,22 +416,6 @@
       "genre": "Americana",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:2bea6396-95e0-4428-95c1-992233a7de75",
-      "title": "Baby Smoove — Late Night Special",
-      "releaseDate": "2026-10-22",
-      "genre": "Rap",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
-      "id": "musicbrainz:904e9dfc-43b0-42e9-bb5b-7cc21154a015",
-      "title": "Baby Smoove — Love Need Me",
-      "releaseDate": "2026-10-22",
-      "genre": "Rap",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6818585067",
@@ -530,14 +506,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:6ad170e1-6f7e-4544-b80c-08aff7b772e1",
-      "title": "Gucci Mane — Against All Odds",
-      "releaseDate": "2026-10-16",
-      "genre": "Rap",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6822944288",
       "title": "Zach Bryan — Backwards",
       "releaseDate": "2026-10-16",
@@ -584,6 +552,14 @@
       "genre": "Americana",
       "status": "Already Dropped",
       "source": "iTunes Search API"
+    },
+    {
+      "id": "musicbrainz:e5ab0ea7-8817-4d20-b8aa-e6350417025a",
+      "title": "Polo G — Still Standing",
+      "releaseDate": "2026-10-09",
+      "genre": "Rap",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6818617894",
@@ -666,14 +642,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:e9df70d5-201b-4697-9c2e-6f592902a947",
-      "title": "Gavin Adcock — The Day I Hang It Up",
-      "releaseDate": "2026-10-02",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6798342679",
       "title": "Judas Priest — Sad Wings of Destiny (50th Anniversary Remixed & Remastered)",
       "releaseDate": "2026-10-02",
@@ -712,14 +680,6 @@
       "genre": "Rap",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:cf0219bf-6d35-4663-a8e2-78ab05ff2645",
-      "title": "Gavin Adcock — Us Again",
-      "releaseDate": "2026-10-01",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6790547272",
@@ -802,6 +762,22 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "itunes:6790547272",
+      "title": "Gavin Adcock — Strangers In A Bar",
+      "releaseDate": "2026-09-28",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6790547272",
+      "title": "Gavin Adcock — Thing For You",
+      "releaseDate": "2026-09-28",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
       "id": "itunes:1894015990",
       "title": "Europe — Come This Madness",
       "releaseDate": "2026-09-25",
@@ -832,14 +808,6 @@
       "genre": "Rock",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:ff392700-b455-4cee-ac99-885a67e396e9",
-      "title": "Flatland Cavalry — Cinnamon Sugar (It’s Love)",
-      "releaseDate": "2026-09-25",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "musicbrainz:0a5b790d-e2be-4397-b822-d7ca8117eae3",
@@ -946,14 +914,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:fd46d891-5744-445c-b8dc-65e1dbb50061",
-      "title": "The Weeknd — ジ・アイドル",
-      "releaseDate": "2026-09-11",
-      "genre": "Pop",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6805913916",
       "title": "Cage the Elephant — Dying In Reverse",
       "releaseDate": "2026-09-10",
@@ -974,6 +934,14 @@
       "title": "Empire Of The Sun — DNA (Ian Asher Remix)",
       "releaseDate": "2026-09-04",
       "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6801587846",
+      "title": "George Michael — Father Figure (Live in Paris, 1988)",
+      "releaseDate": "2026-09-01",
+      "genre": "Pop",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     }
