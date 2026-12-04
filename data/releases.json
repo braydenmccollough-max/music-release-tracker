@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:25:59.366Z",
+  "updatedAt": "2026-12-04T21:58:44.405Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 132,
+    "releaseCount": 129,
     "genres": [
       "Rap",
       "Rock",
@@ -55,6 +55,30 @@
       "releaseDate": "2026-12-11",
       "genre": "Rock",
       "status": "Upcoming",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6807199560",
+      "title": "Bush — Insect Kin (Live On 'Saturday Night Live')",
+      "releaseDate": "2026-12-04",
+      "genre": "Rock",
+      "status": "New",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6834194742",
+      "title": "Empire Of The Sun — Way To Go (M-High Remix)",
+      "releaseDate": "2026-12-04",
+      "genre": "Alternative",
+      "status": "New",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6838509598",
+      "title": "The Paper Kites — Stormwall",
+      "releaseDate": "2026-12-04",
+      "genre": "Americana",
+      "status": "New",
       "source": "iTunes Search API"
     },
     {
@@ -194,14 +218,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:3e9ce240-ab4c-4267-a343-dce37db0417f",
-      "title": "Billy Joel — Summer, Highland Falls (alternate acoustic version)",
-      "releaseDate": "2026-11-20",
-      "genre": "Rock",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6835250277",
       "title": "Empire Of The Sun — Way To Go (Kolter Remix)",
       "releaseDate": "2026-11-20",
@@ -234,22 +250,6 @@
       "source": "MusicBrainz"
     },
     {
-      "id": "itunes:6812412381",
-      "title": "U2 — The Mirror Maker (Rosalía)",
-      "releaseDate": "2026-11-13",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:4d1de2e6-1f81-40bd-ad60-cc44c74844b1",
-      "title": "Vincent Mason — Something to Lose (live acoustic)",
-      "releaseDate": "2026-11-13",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6781405825",
       "title": "Waylon Jennings — Diamonds",
       "releaseDate": "2026-11-13",
@@ -260,14 +260,6 @@
     {
       "id": "itunes:6812412381",
       "title": "U2 — Can’t Stop Us Now",
-      "releaseDate": "2026-11-12",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6812412381",
-      "title": "U2 — Glorify",
       "releaseDate": "2026-11-12",
       "genre": "Alternative",
       "status": "Already Dropped",
@@ -290,8 +282,24 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "itunes:6812412381",
+      "title": "U2 — Midnight Sunshine",
+      "releaseDate": "2026-11-12",
+      "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
       "id": "itunes:6832568586",
       "title": "U2 — Torn (feat. Dolly Parton)",
+      "releaseDate": "2026-11-11",
+      "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6842497094",
+      "title": "U2 — Torn (Kent Wells Version) [feat. Dolly Parton]",
       "releaseDate": "2026-11-11",
       "genre": "Alternative",
       "status": "Already Dropped",
@@ -306,26 +314,18 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "itunes:6786070473",
-      "title": "Asia — Is This The Life?",
-      "releaseDate": "2026-11-06",
-      "genre": "Rock",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6786070473",
-      "title": "Asia — The Traveller (Into The Light)",
-      "releaseDate": "2026-11-06",
-      "genre": "Rock",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
       "id": "itunes:6829565454",
       "title": "Empire Of The Sun — Way To Go (Aaron Hibell Remix)",
       "releaseDate": "2026-11-06",
       "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6801587846",
+      "title": "George Michael — Careless Whisper (Live in Paris, 1988)",
+      "releaseDate": "2026-11-06",
+      "genre": "Pop",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     },
@@ -498,6 +498,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "itunes:6792889537",
+      "title": "Queen — We Will Rock You (Live in Budapest)",
+      "releaseDate": "2026-10-30",
+      "genre": "Rock",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
       "id": "itunes:6825689288",
       "title": "Jason Derulo — MOVE LIKE THAT",
       "releaseDate": "2026-10-27",
@@ -624,14 +632,6 @@
       "genre": "Alternative",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:106d40bb-628c-4104-8ed2-98d32ea5f7f3",
-      "title": "The Smashing Pumpkins — Black Stars",
-      "releaseDate": "2026-10-16",
-      "genre": "Grunge",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6822944288",
@@ -802,14 +802,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:9f50fc87-2c97-4fe0-a588-52739790df40",
-      "title": "The Smashing Pumpkins — Absolute Zeros",
-      "releaseDate": "2026-10-02",
-      "genre": "Grunge",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6816254463",
       "title": "Bruno Mars — Dance With Me",
       "releaseDate": "2026-10-01",
@@ -946,14 +938,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:ff392700-b455-4cee-ac99-885a67e396e9",
-      "title": "Flatland Cavalry — Cinnamon Sugar (It’s Love)",
-      "releaseDate": "2026-09-25",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "musicbrainz:0a5b790d-e2be-4397-b822-d7ca8117eae3",
       "title": "Marcus King — Blue",
       "releaseDate": "2026-09-25",
@@ -1070,14 +1054,6 @@
       "title": "David Allan Coe — You Never Even Called Me by My Name",
       "releaseDate": "2026-09-06",
       "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6804917226",
-      "title": "Empire Of The Sun — DNA (Ian Asher Remix)",
-      "releaseDate": "2026-09-04",
-      "genre": "Alternative",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     }
