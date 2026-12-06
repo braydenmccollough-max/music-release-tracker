@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:53:00.710Z",
+  "updatedAt": "2026-12-06T21:48:20.220Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 130,
+    "releaseCount": 133,
     "genres": [
       "Rap",
       "Rock",
@@ -202,14 +202,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "itunes:6835969610",
-      "title": "Billy Joel — She's Right On Time (Live at Madison Square Garden, New York, NY, Dec 20, 2021)",
-      "releaseDate": "2026-11-27",
-      "genre": "Rock",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
       "id": "itunes:6841584788",
       "title": "UB40 — You're Still The One",
       "releaseDate": "2026-11-25",
@@ -242,12 +234,12 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:a805cf88-7b0a-437b-99a4-cfd5d097a01c",
-      "title": "Ella Langley — Here Then We're Gone",
+      "id": "itunes:6812412381",
+      "title": "U2 — The Mirror Maker (Rosalía)",
       "releaseDate": "2026-11-13",
-      "genre": "Country",
+      "genre": "Alternative",
       "status": "Already Dropped",
-      "source": "MusicBrainz"
+      "source": "iTunes Search API"
     },
     {
       "id": "musicbrainz:4d1de2e6-1f81-40bd-ad60-cc44c74844b1",
@@ -283,23 +275,7 @@
     },
     {
       "id": "itunes:6812412381",
-      "title": "U2 — If The World Is At War We Better Not Be",
-      "releaseDate": "2026-11-12",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6812412381",
       "title": "U2 — La Reina",
-      "releaseDate": "2026-11-12",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6812412381",
-      "title": "U2 — Superficiality",
       "releaseDate": "2026-11-12",
       "genre": "Alternative",
       "status": "Already Dropped",
@@ -498,6 +474,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:db8368b9-aa6a-4d67-b46b-713851ce4e53",
+      "title": "The Neighbourhood — Why'd You Have to Leave",
+      "releaseDate": "2026-11-06",
+      "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6824666469",
       "title": "The Neighbourhood — Why'd You Have To Leave?",
       "releaseDate": "2026-11-06",
@@ -552,6 +536,22 @@
       "genre": "Americana",
       "status": "Already Dropped",
       "source": "iTunes Search API"
+    },
+    {
+      "id": "musicbrainz:2bea6396-95e0-4428-95c1-992233a7de75",
+      "title": "Baby Smoove — Late Night Special",
+      "releaseDate": "2026-10-22",
+      "genre": "Rap",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
+      "id": "musicbrainz:904e9dfc-43b0-42e9-bb5b-7cc21154a015",
+      "title": "Baby Smoove — Love Need Me",
+      "releaseDate": "2026-10-22",
+      "genre": "Rap",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6818585067",
@@ -666,6 +666,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:6aceb90a-ecfc-491f-a706-13d8c7a51ae8",
+      "title": "Zach Bryan — Young Manhood and Other Donatable Organs",
+      "releaseDate": "2026-10-16",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6822478641",
       "title": "Gucci Mane — Against All Odds",
       "releaseDate": "2026-10-15",
@@ -688,6 +696,14 @@
       "genre": "Americana",
       "status": "Already Dropped",
       "source": "iTunes Search API"
+    },
+    {
+      "id": "musicbrainz:f00cafdb-ce0a-4b02-92cf-32f4a797895c",
+      "title": "Queen — Crazy Little Thing Called Love (live in Budapest)",
+      "releaseDate": "2026-10-09",
+      "genre": "Rock",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6818617894",
@@ -770,6 +786,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:e9df70d5-201b-4697-9c2e-6f592902a947",
+      "title": "Gavin Adcock — The Day I Hang It Up",
+      "releaseDate": "2026-10-02",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6798342679",
       "title": "Judas Priest — Sad Wings of Destiny (50th Anniversary Remixed & Remastered)",
       "releaseDate": "2026-10-02",
@@ -808,6 +832,14 @@
       "genre": "Rap",
       "status": "Already Dropped",
       "source": "iTunes Search API"
+    },
+    {
+      "id": "musicbrainz:cf0219bf-6d35-4663-a8e2-78ab05ff2645",
+      "title": "Gavin Adcock — Us Again",
+      "releaseDate": "2026-10-01",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6790547272",
@@ -890,22 +922,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "itunes:6790547272",
-      "title": "Gavin Adcock — Strangers In A Bar",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6790547272",
-      "title": "Gavin Adcock — Thing For You",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
       "id": "itunes:1894015990",
       "title": "Europe — Come This Madness",
       "releaseDate": "2026-09-25",
@@ -942,6 +958,14 @@
       "title": "Flatland Cavalry — Cinnamon Sugar (It’s Love)",
       "releaseDate": "2026-09-25",
       "genre": "Country",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
+      "id": "musicbrainz:0a5b790d-e2be-4397-b822-d7ca8117eae3",
+      "title": "Marcus King — Blue",
+      "releaseDate": "2026-09-25",
+      "genre": "Americana",
       "status": "Already Dropped",
       "source": "MusicBrainz"
     },
@@ -1010,6 +1034,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:d191c548-4126-4eb1-89f7-677000f21f11",
+      "title": "Drake — FEAR OF MISSING OUT",
+      "releaseDate": "2026-09-15",
+      "genre": "Rap",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6773766930",
       "title": "Nicholas Jamerson — Be Strong",
       "releaseDate": "2026-09-11",
@@ -1054,14 +1086,6 @@
       "title": "Cage the Elephant — Dying In Reverse",
       "releaseDate": "2026-09-10",
       "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6802809817",
-      "title": "David Allan Coe — You Never Even Called Me by My Name",
-      "releaseDate": "2026-09-06",
-      "genre": "Country",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     }
