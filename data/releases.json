@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:02:52.654Z",
+  "updatedAt": "2026-12-11T07:07:27.786Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 122,
+    "releaseCount": 109,
     "genres": [
       "Rap",
       "Rock",
@@ -46,7 +46,7 @@
       "title": "Billy Joel — Turnstiles - 50th Anniversary",
       "releaseDate": "2026-12-11",
       "genre": "Rock",
-      "status": "Upcoming",
+      "status": "New",
       "source": "iTunes Search API"
     },
     {
@@ -54,7 +54,7 @@
       "title": "Bush — Razorblade Suitcase (Deluxe Edition)",
       "releaseDate": "2026-12-11",
       "genre": "Rock",
-      "status": "Upcoming",
+      "status": "New",
       "source": "iTunes Search API"
     },
     {
@@ -86,7 +86,7 @@
       "title": "Beach Weather — Solar Flare",
       "releaseDate": "2026-12-03",
       "genre": "Alternative",
-      "status": "New",
+      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
@@ -107,14 +107,6 @@
     },
     {
       "id": "itunes:6834448511",
-      "title": "Pearl Jam — Deep (Live 2016)",
-      "releaseDate": "2026-12-01",
-      "genre": "Grunge",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6834448511",
       "title": "Pearl Jam — Even Flow (Live 2016)",
       "releaseDate": "2026-12-01",
       "genre": "Grunge",
@@ -123,47 +115,7 @@
     },
     {
       "id": "itunes:6834448511",
-      "title": "Pearl Jam — Garden (Live 2016)",
-      "releaseDate": "2026-12-01",
-      "genre": "Grunge",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6834448511",
       "title": "Pearl Jam — Jeremy (Live 2016)",
-      "releaseDate": "2026-12-01",
-      "genre": "Grunge",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6834448511",
-      "title": "Pearl Jam — Master Slave (Live 2016)",
-      "releaseDate": "2026-12-01",
-      "genre": "Grunge",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6834448511",
-      "title": "Pearl Jam — Oceans (Live 2016)",
-      "releaseDate": "2026-12-01",
-      "genre": "Grunge",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6834448511",
-      "title": "Pearl Jam — Release (Live 2016)",
-      "releaseDate": "2026-12-01",
-      "genre": "Grunge",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6834448511",
-      "title": "Pearl Jam — Why Go (Live 2016)",
       "releaseDate": "2026-12-01",
       "genre": "Grunge",
       "status": "Already Dropped",
@@ -202,16 +154,16 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:701fe978-9d5c-4ddb-a564-840595869a96",
-      "title": "Queen — Thank God It's Christmas... Again!",
-      "releaseDate": "2026-11-16",
-      "genre": "Rock",
+      "id": "itunes:6835250277",
+      "title": "Empire Of The Sun — Way To Go (Kolter's Tripped Out Mix)",
+      "releaseDate": "2026-11-20",
+      "genre": "Alternative",
       "status": "Already Dropped",
-      "source": "MusicBrainz"
+      "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:a805cf88-7b0a-437b-99a4-cfd5d097a01c",
-      "title": "Ella Langley — Here Then We're Gone",
+      "id": "musicbrainz:4d1de2e6-1f81-40bd-ad60-cc44c74844b1",
+      "title": "Vincent Mason — Something to Lose (live acoustic)",
       "releaseDate": "2026-11-13",
       "genre": "Country",
       "status": "Already Dropped",
@@ -594,14 +546,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:6aceb90a-ecfc-491f-a706-13d8c7a51ae8",
-      "title": "Zach Bryan — Young Manhood and Other Donatable Organs",
-      "releaseDate": "2026-10-16",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6822478641",
       "title": "Gucci Mane — Against All Odds",
       "releaseDate": "2026-10-15",
@@ -624,6 +568,14 @@
       "genre": "Americana",
       "status": "Already Dropped",
       "source": "iTunes Search API"
+    },
+    {
+      "id": "musicbrainz:e5ab0ea7-8817-4d20-b8aa-e6350417025a",
+      "title": "Polo G — Still Standing",
+      "releaseDate": "2026-10-09",
+      "genre": "Rap",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6818617894",
@@ -882,22 +834,6 @@
       "source": "MusicBrainz"
     },
     {
-      "id": "musicbrainz:0a5b790d-e2be-4397-b822-d7ca8117eae3",
-      "title": "Marcus King — Blue",
-      "releaseDate": "2026-09-25",
-      "genre": "Americana",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
-      "id": "musicbrainz:03e6145b-89d2-47ae-a64b-e4ef877d0177",
-      "title": "Zach Bryan — Summertime Blues",
-      "releaseDate": "2026-09-25",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:1825982048",
       "title": "Billy Idol — Cradle Of Love (R3HAB Remix)",
       "releaseDate": "2026-09-18",
@@ -954,50 +890,10 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "itunes:6773766930",
-      "title": "Nicholas Jamerson — Be Strong",
-      "releaseDate": "2026-09-11",
-      "genre": "Americana",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6773766930",
-      "title": "Nicholas Jamerson — Blow'd In The Creek",
-      "releaseDate": "2026-09-11",
-      "genre": "Americana",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6773766930",
-      "title": "Nicholas Jamerson — Hollerin' And Wallerin'",
-      "releaseDate": "2026-09-11",
-      "genre": "Americana",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6773766930",
-      "title": "Nicholas Jamerson — How Great Thou Art",
-      "releaseDate": "2026-09-11",
-      "genre": "Americana",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6773766930",
-      "title": "Nicholas Jamerson — Rabbit Holes (Vol. 1)",
-      "releaseDate": "2026-09-11",
-      "genre": "Americana",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:fd46d891-5744-445c-b8dc-65e1dbb50061",
-      "title": "The Weeknd — ジ・アイドル",
-      "releaseDate": "2026-09-11",
-      "genre": "Pop",
+      "id": "musicbrainz:d191c548-4126-4eb1-89f7-677000f21f11",
+      "title": "Drake — FEAR OF MISSING OUT",
+      "releaseDate": "2026-09-15",
+      "genre": "Rap",
       "status": "Already Dropped",
       "source": "MusicBrainz"
     }
