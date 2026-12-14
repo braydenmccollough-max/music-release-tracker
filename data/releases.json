@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:40:26.366Z",
+  "updatedAt": "2026-12-14T04:52:24.754Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 119,
+    "releaseCount": 120,
     "genres": [
       "Rap",
       "Rock",
@@ -162,6 +162,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:367d08f1-de67-48a1-8cd7-8feb88db08c1",
+      "title": "Doe Boy — 06 Cleveland",
+      "releaseDate": "2026-12-11",
+      "genre": "Rap",
+      "status": "New",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6843158074",
       "title": "Night Ranger — Feliz Navidad (Live)",
       "releaseDate": "2026-12-07",
@@ -240,6 +248,14 @@
       "genre": "Alternative",
       "status": "Already Dropped",
       "source": "iTunes Search API"
+    },
+    {
+      "id": "musicbrainz:a805cf88-7b0a-437b-99a4-cfd5d097a01c",
+      "title": "Ella Langley — Here Then We're Gone",
+      "releaseDate": "2026-11-13",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6812412381",
@@ -968,14 +984,6 @@
       "genre": "Alternative",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:b00d0aa8-2b92-4da4-b04a-febffb8d8ce3",
-      "title": "Beach House — April Suzanne",
-      "releaseDate": "2026-09-16",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     }
   ]
 }
