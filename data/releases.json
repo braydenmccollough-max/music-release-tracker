@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T04:52:24.754Z",
+  "updatedAt": "2026-12-15T11:18:41.800Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 120,
+    "releaseCount": 121,
     "genres": [
       "Rap",
       "Rock",
@@ -30,6 +30,14 @@
       "title": "UB40 — Unstoppable",
       "releaseDate": "2027-04-23",
       "genre": "Reggae",
+      "status": "Upcoming",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6843141463",
+      "title": "Asia — Alpha - Live In England (Live)",
+      "releaseDate": "2027-02-19",
+      "genre": "Rock",
       "status": "Upcoming",
       "source": "iTunes Search API"
     },
@@ -162,19 +170,11 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:367d08f1-de67-48a1-8cd7-8feb88db08c1",
-      "title": "Doe Boy — 06 Cleveland",
-      "releaseDate": "2026-12-11",
-      "genre": "Rap",
-      "status": "New",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6843158074",
       "title": "Night Ranger — Feliz Navidad (Live)",
       "releaseDate": "2026-12-07",
       "genre": "Rock",
-      "status": "New",
+      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
@@ -202,30 +202,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "itunes:6834448511",
-      "title": "Pearl Jam — Alive (Live 2016)",
-      "releaseDate": "2026-12-01",
-      "genre": "Grunge",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6834448511",
-      "title": "Pearl Jam — Black (Live 2016)",
-      "releaseDate": "2026-12-01",
-      "genre": "Grunge",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6834448511",
-      "title": "Pearl Jam — Even Flow (Live 2016)",
-      "releaseDate": "2026-12-01",
-      "genre": "Grunge",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
       "id": "itunes:6841584788",
       "title": "UB40 — You're Still The One",
       "releaseDate": "2026-11-25",
@@ -242,28 +218,12 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "itunes:6835250277",
-      "title": "Empire Of The Sun — Way To Go (Kolter's Tripped Out Mix)",
-      "releaseDate": "2026-11-20",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
       "id": "musicbrainz:a805cf88-7b0a-437b-99a4-cfd5d097a01c",
       "title": "Ella Langley — Here Then We're Gone",
       "releaseDate": "2026-11-13",
       "genre": "Country",
       "status": "Already Dropped",
       "source": "MusicBrainz"
-    },
-    {
-      "id": "itunes:6812412381",
-      "title": "U2 — The Mirror Maker (Rosalía)",
-      "releaseDate": "2026-11-13",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
     },
     {
       "id": "musicbrainz:4d1de2e6-1f81-40bd-ad60-cc44c74844b1",
@@ -278,14 +238,6 @@
       "title": "Waylon Jennings — Diamonds",
       "releaseDate": "2026-11-13",
       "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6812412381",
-      "title": "U2 — Can’t Stop Us Now",
-      "releaseDate": "2026-11-12",
-      "genre": "Alternative",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     },
@@ -331,14 +283,6 @@
     },
     {
       "id": "itunes:6801587846",
-      "title": "George Michael — A Different Corner (Live in Paris, 1988)",
-      "releaseDate": "2026-11-06",
-      "genre": "Pop",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6801587846",
       "title": "George Michael — Careless Whisper (Live in Paris, 1988)",
       "releaseDate": "2026-11-06",
       "genre": "Pop",
@@ -364,6 +308,22 @@
     {
       "id": "itunes:6801587846",
       "title": "George Michael — I Want Your Sex (Live in Paris, 1988)",
+      "releaseDate": "2026-11-06",
+      "genre": "Pop",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6801587846",
+      "title": "George Michael — I'm Your Man (Live in Paris, 1988)",
+      "releaseDate": "2026-11-06",
+      "genre": "Pop",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6801587846",
+      "title": "George Michael — One More Try (Live in Paris, 1988)",
       "releaseDate": "2026-11-06",
       "genre": "Pop",
       "status": "Already Dropped",
@@ -490,6 +450,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:db8368b9-aa6a-4d67-b46b-713851ce4e53",
+      "title": "The Neighbourhood — Why'd You Have to Leave",
+      "releaseDate": "2026-11-06",
+      "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6824666469",
       "title": "The Neighbourhood — Why'd You Have To Leave?",
       "releaseDate": "2026-11-06",
@@ -502,6 +470,22 @@
       "title": "Cage the Elephant — Make It Easy",
       "releaseDate": "2026-11-05",
       "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6792889537",
+      "title": "Queen — We Are The Champions (Live in Budapest)",
+      "releaseDate": "2026-10-30",
+      "genre": "Rock",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6792889537",
+      "title": "Queen — We Will Rock You (Live in Budapest)",
+      "releaseDate": "2026-10-30",
+      "genre": "Rock",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     },
@@ -528,6 +512,22 @@
       "genre": "Americana",
       "status": "Already Dropped",
       "source": "iTunes Search API"
+    },
+    {
+      "id": "musicbrainz:2bea6396-95e0-4428-95c1-992233a7de75",
+      "title": "Baby Smoove — Late Night Special",
+      "releaseDate": "2026-10-22",
+      "genre": "Rap",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
+      "id": "musicbrainz:904e9dfc-43b0-42e9-bb5b-7cc21154a015",
+      "title": "Baby Smoove — Love Need Me",
+      "releaseDate": "2026-10-22",
+      "genre": "Rap",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6818585067",
@@ -674,10 +674,10 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:e118b621-fe4c-49a1-a3c4-4ad874dcfd24",
-      "title": "Pitbull — PITCOIN",
+      "id": "musicbrainz:f00cafdb-ce0a-4b02-92cf-32f4a797895c",
+      "title": "Queen — Crazy Little Thing Called Love (live in Budapest)",
       "releaseDate": "2026-10-09",
-      "genre": "Pop",
+      "genre": "Rock",
       "status": "Already Dropped",
       "source": "MusicBrainz"
     },
@@ -762,14 +762,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:e9df70d5-201b-4697-9c2e-6f592902a947",
-      "title": "Gavin Adcock — The Day I Hang It Up",
-      "releaseDate": "2026-10-02",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6798342679",
       "title": "Judas Priest — Sad Wings of Destiny (50th Anniversary Remixed & Remastered)",
       "releaseDate": "2026-10-02",
@@ -808,14 +800,6 @@
       "genre": "Rap",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:cf0219bf-6d35-4663-a8e2-78ab05ff2645",
-      "title": "Gavin Adcock — Us Again",
-      "releaseDate": "2026-10-01",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6790547272",
@@ -898,6 +882,22 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "itunes:6790547272",
+      "title": "Gavin Adcock — Strangers In A Bar",
+      "releaseDate": "2026-09-28",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6790547272",
+      "title": "Gavin Adcock — Thing For You",
+      "releaseDate": "2026-09-28",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
       "id": "itunes:1894015990",
       "title": "Europe — Come This Madness",
       "releaseDate": "2026-09-25",
@@ -928,6 +928,14 @@
       "genre": "Rock",
       "status": "Already Dropped",
       "source": "iTunes Search API"
+    },
+    {
+      "id": "musicbrainz:ff392700-b455-4cee-ac99-885a67e396e9",
+      "title": "Flatland Cavalry — Cinnamon Sugar (It’s Love)",
+      "releaseDate": "2026-09-25",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
     },
     {
       "id": "itunes:1825982048",
