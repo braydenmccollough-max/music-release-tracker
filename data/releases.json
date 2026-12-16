@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:18:41.800Z",
+  "updatedAt": "2026-12-16T07:05:21.427Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 121,
+    "releaseCount": 130,
     "genres": [
       "Rap",
       "Rock",
@@ -99,7 +99,7 @@
     },
     {
       "id": "itunes:6814651927",
-      "title": "Billy Joel — Captain Jack (Live at The Palmer Auditorium, New London, CT - December 5 & 6, 1976)",
+      "title": "Billy Joel — Captain Jack (Live at The Palmer Auditorium, New London, CT - December 5, 1976)",
       "releaseDate": "2026-12-11",
       "genre": "Rock",
       "status": "New",
@@ -170,6 +170,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:367d08f1-de67-48a1-8cd7-8feb88db08c1",
+      "title": "Doe Boy — 06 Cleveland",
+      "releaseDate": "2026-12-11",
+      "genre": "Rap",
+      "status": "New",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6843158074",
       "title": "Night Ranger — Feliz Navidad (Live)",
       "releaseDate": "2026-12-07",
@@ -202,6 +210,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "itunes:6834448511",
+      "title": "Pearl Jam — Even Flow (Live 2016)",
+      "releaseDate": "2026-12-01",
+      "genre": "Grunge",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
       "id": "itunes:6841584788",
       "title": "UB40 — You're Still The One",
       "releaseDate": "2026-11-25",
@@ -218,12 +234,44 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "itunes:6835250277",
+      "title": "Empire Of The Sun — Way To Go (Kolter's Tripped Out Mix)",
+      "releaseDate": "2026-11-20",
+      "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6829855293",
+      "title": "Stereophonics — Maybe Tomorrow",
+      "releaseDate": "2026-11-20",
+      "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
       "id": "musicbrainz:a805cf88-7b0a-437b-99a4-cfd5d097a01c",
       "title": "Ella Langley — Here Then We're Gone",
       "releaseDate": "2026-11-13",
       "genre": "Country",
       "status": "Already Dropped",
       "source": "MusicBrainz"
+    },
+    {
+      "id": "musicbrainz:83563aa0-19fa-4737-ae1f-ce42566cd604",
+      "title": "Polo G — Dope Spot",
+      "releaseDate": "2026-11-13",
+      "genre": "Rap",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
+      "id": "itunes:6812412381",
+      "title": "U2 — The Mirror Maker (Rosalía)",
+      "releaseDate": "2026-11-13",
+      "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
     },
     {
       "id": "musicbrainz:4d1de2e6-1f81-40bd-ad60-cc44c74844b1",
@@ -243,7 +291,31 @@
     },
     {
       "id": "itunes:6812412381",
+      "title": "U2 — Can’t Stop Us Now",
+      "releaseDate": "2026-11-12",
+      "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6812412381",
+      "title": "U2 — Glorify",
+      "releaseDate": "2026-11-12",
+      "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6812412381",
       "title": "U2 — Go (Carnaval De Luz)",
+      "releaseDate": "2026-11-12",
+      "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6812412381",
+      "title": "U2 — La Reina",
       "releaseDate": "2026-11-12",
       "genre": "Alternative",
       "status": "Already Dropped",
@@ -323,7 +395,7 @@
     },
     {
       "id": "itunes:6801587846",
-      "title": "George Michael — One More Try (Live in Paris, 1988)",
+      "title": "George Michael — Monkey (Live in Paris, 1988)",
       "releaseDate": "2026-11-06",
       "genre": "Pop",
       "status": "Already Dropped",
@@ -450,14 +522,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:db8368b9-aa6a-4d67-b46b-713851ce4e53",
-      "title": "The Neighbourhood — Why'd You Have to Leave",
-      "releaseDate": "2026-11-06",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6824666469",
       "title": "The Neighbourhood — Why'd You Have To Leave?",
       "releaseDate": "2026-11-06",
@@ -475,7 +539,7 @@
     },
     {
       "id": "itunes:6792889537",
-      "title": "Queen — We Are The Champions (Live in Budapest)",
+      "title": "Queen — Another One Bites The Dust (Live in Budapest)",
       "releaseDate": "2026-10-30",
       "genre": "Rock",
       "status": "Already Dropped",
@@ -483,7 +547,7 @@
     },
     {
       "id": "itunes:6792889537",
-      "title": "Queen — We Will Rock You (Live in Budapest)",
+      "title": "Queen — Love Of My Life (Live in Budapest)",
       "releaseDate": "2026-10-30",
       "genre": "Rock",
       "status": "Already Dropped",
@@ -650,6 +714,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:6aceb90a-ecfc-491f-a706-13d8c7a51ae8",
+      "title": "Zach Bryan — Young Manhood and Other Donatable Organs",
+      "releaseDate": "2026-10-16",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6822478641",
       "title": "Gucci Mane — Against All Odds",
       "releaseDate": "2026-10-15",
@@ -674,10 +746,10 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:f00cafdb-ce0a-4b02-92cf-32f4a797895c",
-      "title": "Queen — Crazy Little Thing Called Love (live in Budapest)",
+      "id": "musicbrainz:e118b621-fe4c-49a1-a3c4-4ad874dcfd24",
+      "title": "Pitbull — PITCOIN",
       "releaseDate": "2026-10-09",
-      "genre": "Rock",
+      "genre": "Pop",
       "status": "Already Dropped",
       "source": "MusicBrainz"
     },
