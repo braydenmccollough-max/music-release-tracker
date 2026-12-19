@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:45:18.354Z",
+  "updatedAt": "2026-12-19T18:12:15.395Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 117,
+    "releaseCount": 107,
     "genres": [
       "Rap",
       "Rock",
@@ -91,34 +91,10 @@
     },
     {
       "id": "itunes:6814651927",
-      "title": "Billy Joel — All You Wanna Do Is Dance (Band Demo, February 7, 1975)",
-      "releaseDate": "2026-12-11",
-      "genre": "Rock",
-      "status": "New",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6814651927",
-      "title": "Billy Joel — I've Loved These Days (Take 1 - Dee Murray, Nigel Olsson Session, January 20, 1976)",
-      "releaseDate": "2026-12-11",
-      "genre": "Rock",
-      "status": "New",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6814651927",
-      "title": "Billy Joel — New York State of Mind (Live at The Bottom Line, New York, NY - June 10, 1976)",
-      "releaseDate": "2026-12-11",
-      "genre": "Rock",
-      "status": "New",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6814651927",
       "title": "Billy Joel — New York State of Mind (Live at The Great American Music Hall, June 12, 1975 - Set 1)",
       "releaseDate": "2026-12-11",
       "genre": "Rock",
-      "status": "New",
+      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
@@ -126,15 +102,7 @@
       "title": "Billy Joel — New York State of Mind (Piano/Vocal Demo, 1975)",
       "releaseDate": "2026-12-11",
       "genre": "Rock",
-      "status": "New",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6814651927",
-      "title": "Billy Joel — Oklahoma (Live at The Great American Music Hall, June 9, 1975 - Set 1)",
-      "releaseDate": "2026-12-11",
-      "genre": "Rock",
-      "status": "New",
+      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
@@ -142,7 +110,7 @@
       "title": "Billy Joel — Oklahoma (Piano/Vocal Demo, 1975)",
       "releaseDate": "2026-12-11",
       "genre": "Rock",
-      "status": "New",
+      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
@@ -150,31 +118,7 @@
       "title": "Billy Joel — Piano Man (Live at The Bottom Line, New York, NY - June 10, 1976)",
       "releaseDate": "2026-12-11",
       "genre": "Rock",
-      "status": "New",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6814651927",
-      "title": "Billy Joel — Prelude / Angry Young Man (Take 9 - Dee Murray, Nigel Olsson Session, January 19, 1976)",
-      "releaseDate": "2026-12-11",
-      "genre": "Rock",
-      "status": "New",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6814651927",
-      "title": "Billy Joel — Say Goodbye to Hollywood (Piano /Vocal Demo with Percussion Overdub, 1975)",
-      "releaseDate": "2026-12-11",
-      "genre": "Rock",
-      "status": "New",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6814651927",
-      "title": "Billy Joel — The Entertainer (Live at The Bottom Line, New York, NY - June 10, 1976)",
-      "releaseDate": "2026-12-11",
-      "genre": "Rock",
-      "status": "New",
+      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
@@ -182,16 +126,8 @@
       "title": "Bush — Razorblade Suitcase (Deluxe Edition)",
       "releaseDate": "2026-12-11",
       "genre": "Rock",
-      "status": "New",
+      "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:367d08f1-de67-48a1-8cd7-8feb88db08c1",
-      "title": "Doe Boy — 06 Cleveland",
-      "releaseDate": "2026-12-11",
-      "genre": "Rap",
-      "status": "New",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6843158074",
@@ -226,6 +162,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "itunes:6834448511",
+      "title": "Pearl Jam — Alive (Live 2016)",
+      "releaseDate": "2026-12-01",
+      "genre": "Grunge",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
       "id": "itunes:6835969610",
       "title": "Billy Joel — Holidays",
       "releaseDate": "2026-11-27",
@@ -248,6 +192,22 @@
       "genre": "Alternative",
       "status": "Already Dropped",
       "source": "iTunes Search API"
+    },
+    {
+      "id": "musicbrainz:a805cf88-7b0a-437b-99a4-cfd5d097a01c",
+      "title": "Ella Langley — Here Then We're Gone",
+      "releaseDate": "2026-11-13",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
+      "id": "musicbrainz:4d1de2e6-1f81-40bd-ad60-cc44c74844b1",
+      "title": "Vincent Mason — Something to Lose (live acoustic)",
+      "releaseDate": "2026-11-13",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6781405825",
@@ -514,22 +474,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:2bea6396-95e0-4428-95c1-992233a7de75",
-      "title": "Baby Smoove — Late Night Special",
-      "releaseDate": "2026-10-22",
-      "genre": "Rap",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
-      "id": "musicbrainz:904e9dfc-43b0-42e9-bb5b-7cc21154a015",
-      "title": "Baby Smoove — Love Need Me",
-      "releaseDate": "2026-10-22",
-      "genre": "Rap",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6818585067",
       "title": "Big Mountain — Vodoo",
       "releaseDate": "2026-10-16",
@@ -626,14 +570,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:6ad170e1-6f7e-4544-b80c-08aff7b772e1",
-      "title": "Gucci Mane — Against All Odds",
-      "releaseDate": "2026-10-16",
-      "genre": "Rap",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6822944288",
       "title": "Zach Bryan — Backwards",
       "releaseDate": "2026-10-16",
@@ -686,14 +622,6 @@
       "title": "Pitbull — PITCOIN",
       "releaseDate": "2026-10-09",
       "genre": "Pop",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
-      "id": "musicbrainz:f00cafdb-ce0a-4b02-92cf-32f4a797895c",
-      "title": "Queen — Crazy Little Thing Called Love (live in Budapest)",
-      "releaseDate": "2026-10-09",
-      "genre": "Rock",
       "status": "Already Dropped",
       "source": "MusicBrainz"
     },
@@ -778,6 +706,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:e9df70d5-201b-4697-9c2e-6f592902a947",
+      "title": "Gavin Adcock — The Day I Hang It Up",
+      "releaseDate": "2026-10-02",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6798342679",
       "title": "Judas Priest — Sad Wings of Destiny (50th Anniversary Remixed & Remastered)",
       "releaseDate": "2026-10-02",
@@ -814,6 +750,22 @@
       "title": "Drake — HABIBTI (FOMO)",
       "releaseDate": "2026-10-01",
       "genre": "Rap",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "musicbrainz:cf0219bf-6d35-4663-a8e2-78ab05ff2645",
+      "title": "Gavin Adcock — Us Again",
+      "releaseDate": "2026-10-01",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
+      "id": "itunes:6814651927",
+      "title": "Billy Joel — Turnstiles (50th Anniversary Edition)",
+      "releaseDate": "2026-09-29",
+      "genre": "Rock",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     },
@@ -898,22 +850,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "itunes:6790547272",
-      "title": "Gavin Adcock — Strangers In A Bar",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6790547272",
-      "title": "Gavin Adcock — Thing For You",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
       "id": "itunes:1894015990",
       "title": "Europe — Come This Madness",
       "releaseDate": "2026-09-25",
@@ -944,22 +880,6 @@
       "genre": "Rock",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:ff392700-b455-4cee-ac99-885a67e396e9",
-      "title": "Flatland Cavalry — Cinnamon Sugar (It’s Love)",
-      "releaseDate": "2026-09-25",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
-      "id": "musicbrainz:0a5b790d-e2be-4397-b822-d7ca8117eae3",
-      "title": "Marcus King — Blue",
-      "releaseDate": "2026-09-25",
-      "genre": "Americana",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     }
   ]
 }
