@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:12:15.395Z",
+  "updatedAt": "2026-12-20T18:17:45.538Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 107,
+    "releaseCount": 108,
     "genres": [
       "Rap",
       "Rock",
@@ -30,14 +30,6 @@
       "title": "UB40 — Unstoppable",
       "releaseDate": "2027-04-23",
       "genre": "Reggae",
-      "status": "Upcoming",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6843141463",
-      "title": "Asia — Alpha - Live In England (Live)",
-      "releaseDate": "2027-02-19",
-      "genre": "Rock",
       "status": "Upcoming",
       "source": "iTunes Search API"
     },
@@ -87,22 +79,6 @@
       "releaseDate": "2026-12-18",
       "genre": "Alternative",
       "status": "New",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6814651927",
-      "title": "Billy Joel — New York State of Mind (Live at The Great American Music Hall, June 12, 1975 - Set 1)",
-      "releaseDate": "2026-12-11",
-      "genre": "Rock",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6814651927",
-      "title": "Billy Joel — New York State of Mind (Piano/Vocal Demo, 1975)",
-      "releaseDate": "2026-12-11",
-      "genre": "Rock",
-      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
@@ -162,14 +138,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "itunes:6834448511",
-      "title": "Pearl Jam — Alive (Live 2016)",
-      "releaseDate": "2026-12-01",
-      "genre": "Grunge",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
       "id": "itunes:6835969610",
       "title": "Billy Joel — Holidays",
       "releaseDate": "2026-11-27",
@@ -194,16 +162,24 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:a805cf88-7b0a-437b-99a4-cfd5d097a01c",
-      "title": "Ella Langley — Here Then We're Gone",
-      "releaseDate": "2026-11-13",
-      "genre": "Country",
+      "id": "itunes:6835250277",
+      "title": "Empire Of The Sun — Way To Go (Kolter's Tripped Out Mix)",
+      "releaseDate": "2026-11-20",
+      "genre": "Alternative",
       "status": "Already Dropped",
-      "source": "MusicBrainz"
+      "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:4d1de2e6-1f81-40bd-ad60-cc44c74844b1",
-      "title": "Vincent Mason — Something to Lose (live acoustic)",
+      "id": "itunes:6829855293",
+      "title": "Stereophonics — Maybe Tomorrow",
+      "releaseDate": "2026-11-20",
+      "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "musicbrainz:a805cf88-7b0a-437b-99a4-cfd5d097a01c",
+      "title": "Ella Langley — Here Then We're Gone",
       "releaseDate": "2026-11-13",
       "genre": "Country",
       "status": "Already Dropped",
@@ -300,6 +276,14 @@
     {
       "id": "itunes:6801587846",
       "title": "George Michael — I'm Your Man (Live in Paris, 1988)",
+      "releaseDate": "2026-11-06",
+      "genre": "Pop",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6801587846",
+      "title": "George Michael — One More Try (Live in Paris, 1988)",
       "releaseDate": "2026-11-06",
       "genre": "Pop",
       "status": "Already Dropped",
@@ -443,7 +427,23 @@
     },
     {
       "id": "itunes:6792889537",
+      "title": "Queen — Bohemian Rhapsody (Live in Budapest)",
+      "releaseDate": "2026-10-30",
+      "genre": "Rock",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6792889537",
       "title": "Queen — We Are The Champions (Live in Budapest)",
+      "releaseDate": "2026-10-30",
+      "genre": "Rock",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6792889537",
+      "title": "Queen — We Will Rock You (Live in Budapest)",
       "releaseDate": "2026-10-30",
       "genre": "Rock",
       "status": "Already Dropped",
@@ -706,14 +706,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:e9df70d5-201b-4697-9c2e-6f592902a947",
-      "title": "Gavin Adcock — The Day I Hang It Up",
-      "releaseDate": "2026-10-02",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6798342679",
       "title": "Judas Priest — Sad Wings of Destiny (50th Anniversary Remixed & Remastered)",
       "releaseDate": "2026-10-02",
@@ -752,14 +744,6 @@
       "genre": "Rap",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:cf0219bf-6d35-4663-a8e2-78ab05ff2645",
-      "title": "Gavin Adcock — Us Again",
-      "releaseDate": "2026-10-01",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6814651927",
@@ -850,6 +834,22 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "itunes:6790547272",
+      "title": "Gavin Adcock — Strangers In A Bar",
+      "releaseDate": "2026-09-28",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6790547272",
+      "title": "Gavin Adcock — Thing For You",
+      "releaseDate": "2026-09-28",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
       "id": "itunes:1894015990",
       "title": "Europe — Come This Madness",
       "releaseDate": "2026-09-25",
@@ -880,6 +880,14 @@
       "genre": "Rock",
       "status": "Already Dropped",
       "source": "iTunes Search API"
+    },
+    {
+      "id": "musicbrainz:ff392700-b455-4cee-ac99-885a67e396e9",
+      "title": "Flatland Cavalry — Cinnamon Sugar (It’s Love)",
+      "releaseDate": "2026-09-25",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
     }
   ]
 }
