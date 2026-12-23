@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:20:07.820Z",
+  "updatedAt": "2026-12-23T19:58:39.748Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 98,
+    "releaseCount": 99,
     "genres": [
       "Rap",
       "Rock",
@@ -163,14 +163,6 @@
     },
     {
       "id": "itunes:6812412381",
-      "title": "U2 — Can’t Stop Us Now",
-      "releaseDate": "2026-11-12",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6812412381",
       "title": "U2 — Go (Carnaval De Luz)",
       "releaseDate": "2026-11-12",
       "genre": "Alternative",
@@ -211,6 +203,14 @@
     },
     {
       "id": "itunes:6801587846",
+      "title": "George Michael — A Different Corner (Live in Paris, 1988)",
+      "releaseDate": "2026-11-06",
+      "genre": "Pop",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6801587846",
       "title": "George Michael — Careless Whisper (Live in Paris, 1988)",
       "releaseDate": "2026-11-06",
       "genre": "Pop",
@@ -243,7 +243,7 @@
     },
     {
       "id": "itunes:6801587846",
-      "title": "George Michael — I'm Your Man (Live in Paris, 1988)",
+      "title": "George Michael — Monkey (Live in Paris, 1988)",
       "releaseDate": "2026-11-06",
       "genre": "Pop",
       "status": "Already Dropped",
@@ -382,6 +382,14 @@
       "title": "Cage the Elephant — Make It Easy",
       "releaseDate": "2026-11-05",
       "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6792889537",
+      "title": "Queen — We Will Rock You (Live in Budapest)",
+      "releaseDate": "2026-10-30",
+      "genre": "Rock",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     },
@@ -634,14 +642,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:e9df70d5-201b-4697-9c2e-6f592902a947",
-      "title": "Gavin Adcock — The Day I Hang It Up",
-      "releaseDate": "2026-10-02",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6798342679",
       "title": "Judas Priest — Sad Wings of Destiny (50th Anniversary Remixed & Remastered)",
       "releaseDate": "2026-10-02",
@@ -680,14 +680,6 @@
       "genre": "Rap",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:cf0219bf-6d35-4663-a8e2-78ab05ff2645",
-      "title": "Gavin Adcock — Us Again",
-      "releaseDate": "2026-10-01",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6814651927",
@@ -772,6 +764,22 @@
     {
       "id": "itunes:6819413731",
       "title": "Gavin Adcock — Most Wanted",
+      "releaseDate": "2026-09-28",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6790547272",
+      "title": "Gavin Adcock — Strangers In A Bar",
+      "releaseDate": "2026-09-28",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6790547272",
+      "title": "Gavin Adcock — Thing For You",
       "releaseDate": "2026-09-28",
       "genre": "Country",
       "status": "Already Dropped",
