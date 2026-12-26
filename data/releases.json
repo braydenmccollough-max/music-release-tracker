@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:43:54.168Z",
+  "updatedAt": "2026-12-26T18:47:05.410Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 94,
+    "releaseCount": 96,
     "genres": [
       "Rap",
       "Rock",
@@ -46,7 +46,7 @@
       "title": "Empire Of The Sun — Way To Go (Aaron Hibell Remix)",
       "releaseDate": "2026-12-18",
       "genre": "Alternative",
-      "status": "New",
+      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
@@ -54,7 +54,7 @@
       "title": "Empire Of The Sun — Way To Go (Alan Walker Remix)",
       "releaseDate": "2026-12-18",
       "genre": "Alternative",
-      "status": "New",
+      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
@@ -62,7 +62,7 @@
       "title": "Empire Of The Sun — Way To Go (Kolter Remix)",
       "releaseDate": "2026-12-18",
       "genre": "Alternative",
-      "status": "New",
+      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
@@ -70,7 +70,7 @@
       "title": "Empire Of The Sun — Way To Go (M-High Remix)",
       "releaseDate": "2026-12-18",
       "genre": "Alternative",
-      "status": "New",
+      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Empire Of The Sun — Way To Go (Reimagined)",
       "releaseDate": "2026-12-18",
       "genre": "Alternative",
-      "status": "New",
+      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
@@ -88,14 +88,6 @@
       "genre": "Rock",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:367d08f1-de67-48a1-8cd7-8feb88db08c1",
-      "title": "Doe Boy — 06 Cleveland",
-      "releaseDate": "2026-12-11",
-      "genre": "Rap",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6843158074",
@@ -146,6 +138,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:3e9ce240-ab4c-4267-a343-dce37db0417f",
+      "title": "Billy Joel — Summer, Highland Falls (alternate acoustic version)",
+      "releaseDate": "2026-11-20",
+      "genre": "Rock",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6835250277",
       "title": "Empire Of The Sun — Way To Go (Kolter Remix)",
       "releaseDate": "2026-11-20",
@@ -154,18 +154,26 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:4d1de2e6-1f81-40bd-ad60-cc44c74844b1",
-      "title": "Vincent Mason — Something to Lose (live acoustic)",
-      "releaseDate": "2026-11-13",
-      "genre": "Country",
+      "id": "itunes:6829855293",
+      "title": "Stereophonics — Maybe Tomorrow",
+      "releaseDate": "2026-11-20",
+      "genre": "Alternative",
       "status": "Already Dropped",
-      "source": "MusicBrainz"
+      "source": "iTunes Search API"
     },
     {
       "id": "itunes:6781405825",
       "title": "Waylon Jennings — Diamonds",
       "releaseDate": "2026-11-13",
       "genre": "Country",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6812412381",
+      "title": "U2 — Can’t Stop Us Now",
+      "releaseDate": "2026-11-12",
+      "genre": "Alternative",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     },
@@ -206,14 +214,6 @@
       "title": "Empire Of The Sun — Way To Go (Aaron Hibell Remix)",
       "releaseDate": "2026-11-06",
       "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6801587846",
-      "title": "George Michael — A Different Corner (Live in Paris, 1988)",
-      "releaseDate": "2026-11-06",
-      "genre": "Pop",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     },
@@ -370,6 +370,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:db8368b9-aa6a-4d67-b46b-713851ce4e53",
+      "title": "The Neighbourhood — Why'd You Have to Leave",
+      "releaseDate": "2026-11-06",
+      "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6824666469",
       "title": "The Neighbourhood — Why'd You Have To Leave?",
       "releaseDate": "2026-11-06",
@@ -387,7 +395,15 @@
     },
     {
       "id": "itunes:6792889537",
-      "title": "Queen — We Will Rock You (Live in Budapest)",
+      "title": "Queen — A Kind Of Magic (Live in Budapest)",
+      "releaseDate": "2026-10-30",
+      "genre": "Rock",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6792889537",
+      "title": "Queen — Another One Bites The Dust (Live in Budapest)",
       "releaseDate": "2026-10-30",
       "genre": "Rock",
       "status": "Already Dropped",
