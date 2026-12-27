@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T18:47:05.410Z",
+  "updatedAt": "2026-12-27T18:51:33.016Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -138,14 +138,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:3e9ce240-ab4c-4267-a343-dce37db0417f",
-      "title": "Billy Joel — Summer, Highland Falls (alternate acoustic version)",
-      "releaseDate": "2026-11-20",
-      "genre": "Rock",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6835250277",
       "title": "Empire Of The Sun — Way To Go (Kolter Remix)",
       "releaseDate": "2026-11-20",
@@ -186,6 +178,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "itunes:6812412381",
+      "title": "U2 — La Reina",
+      "releaseDate": "2026-11-12",
+      "genre": "Alternative",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
       "id": "itunes:6832568586",
       "title": "U2 — Torn (feat. Dolly Parton)",
       "releaseDate": "2026-11-11",
@@ -219,14 +219,6 @@
     },
     {
       "id": "itunes:6801587846",
-      "title": "George Michael — Careless Whisper (Live in Paris, 1988)",
-      "releaseDate": "2026-11-06",
-      "genre": "Pop",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6801587846",
       "title": "George Michael — Everything She Wants (Live in Paris, 1988)",
       "releaseDate": "2026-11-06",
       "genre": "Pop",
@@ -243,7 +235,23 @@
     },
     {
       "id": "itunes:6801587846",
+      "title": "George Michael — Hard Day (Live in Paris, 1988)",
+      "releaseDate": "2026-11-06",
+      "genre": "Pop",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6801587846",
       "title": "George Michael — I Want Your Sex (Live in Paris, 1988)",
+      "releaseDate": "2026-11-06",
+      "genre": "Pop",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6801587846",
+      "title": "George Michael — I'm Your Man (Live in Paris, 1988)",
       "releaseDate": "2026-11-06",
       "genre": "Pop",
       "status": "Already Dropped",
@@ -368,14 +376,6 @@
       "genre": "Reggae",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:db8368b9-aa6a-4d67-b46b-713851ce4e53",
-      "title": "The Neighbourhood — Why'd You Have to Leave",
-      "releaseDate": "2026-11-06",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6824666469",
@@ -650,14 +650,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:e9df70d5-201b-4697-9c2e-6f592902a947",
-      "title": "Gavin Adcock — The Day I Hang It Up",
-      "releaseDate": "2026-10-02",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6798342679",
       "title": "Judas Priest — Sad Wings of Destiny (50th Anniversary Remixed & Remastered)",
       "releaseDate": "2026-10-02",
@@ -696,14 +688,6 @@
       "genre": "Rap",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:cf0219bf-6d35-4663-a8e2-78ab05ff2645",
-      "title": "Gavin Adcock — Us Again",
-      "releaseDate": "2026-10-01",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6814651927",
@@ -788,6 +772,22 @@
     {
       "id": "itunes:6819413731",
       "title": "Gavin Adcock — Most Wanted",
+      "releaseDate": "2026-09-28",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6790547272",
+      "title": "Gavin Adcock — Strangers In A Bar",
+      "releaseDate": "2026-09-28",
+      "genre": "Country",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6790547272",
+      "title": "Gavin Adcock — Thing For You",
       "releaseDate": "2026-09-28",
       "genre": "Country",
       "status": "Already Dropped",
