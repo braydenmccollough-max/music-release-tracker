@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:51:33.016Z",
+  "updatedAt": "2026-12-28T23:50:21.722Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 96,
+    "releaseCount": 81,
     "genres": [
       "Rap",
       "Rock",
@@ -39,14 +39,6 @@
       "releaseDate": "2027-02-05",
       "genre": "Alternative",
       "status": "Upcoming",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6844858356",
-      "title": "Empire Of The Sun — Way To Go (Aaron Hibell Remix)",
-      "releaseDate": "2026-12-18",
-      "genre": "Alternative",
-      "status": "Already Dropped",
       "source": "iTunes Search API"
     },
     {
@@ -138,16 +130,16 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "itunes:6835250277",
-      "title": "Empire Of The Sun — Way To Go (Kolter Remix)",
+      "id": "musicbrainz:3e9ce240-ab4c-4267-a343-dce37db0417f",
+      "title": "Billy Joel — Summer, Highland Falls (alternate acoustic version)",
       "releaseDate": "2026-11-20",
-      "genre": "Alternative",
+      "genre": "Rock",
       "status": "Already Dropped",
-      "source": "iTunes Search API"
+      "source": "MusicBrainz"
     },
     {
-      "id": "itunes:6829855293",
-      "title": "Stereophonics — Maybe Tomorrow",
+      "id": "itunes:6835250277",
+      "title": "Empire Of The Sun — Way To Go (Kolter Remix)",
       "releaseDate": "2026-11-20",
       "genre": "Alternative",
       "status": "Already Dropped",
@@ -163,23 +155,7 @@
     },
     {
       "id": "itunes:6812412381",
-      "title": "U2 — Can’t Stop Us Now",
-      "releaseDate": "2026-11-12",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6812412381",
       "title": "U2 — Go (Carnaval De Luz)",
-      "releaseDate": "2026-11-12",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6812412381",
-      "title": "U2 — La Reina",
       "releaseDate": "2026-11-12",
       "genre": "Alternative",
       "status": "Already Dropped",
@@ -219,6 +195,14 @@
     },
     {
       "id": "itunes:6801587846",
+      "title": "George Michael — A Different Corner (Live in Paris, 1988)",
+      "releaseDate": "2026-11-06",
+      "genre": "Pop",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6801587846",
       "title": "George Michael — Everything She Wants (Live in Paris, 1988)",
       "releaseDate": "2026-11-06",
       "genre": "Pop",
@@ -235,23 +219,7 @@
     },
     {
       "id": "itunes:6801587846",
-      "title": "George Michael — Hard Day (Live in Paris, 1988)",
-      "releaseDate": "2026-11-06",
-      "genre": "Pop",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6801587846",
       "title": "George Michael — I Want Your Sex (Live in Paris, 1988)",
-      "releaseDate": "2026-11-06",
-      "genre": "Pop",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6801587846",
-      "title": "George Michael — I'm Your Man (Live in Paris, 1988)",
       "releaseDate": "2026-11-06",
       "genre": "Pop",
       "status": "Already Dropped",
@@ -395,7 +363,7 @@
     },
     {
       "id": "itunes:6792889537",
-      "title": "Queen — A Kind Of Magic (Live in Budapest)",
+      "title": "Queen — Bohemian Rhapsody (Live in Budapest)",
       "releaseDate": "2026-10-30",
       "genre": "Rock",
       "status": "Already Dropped",
@@ -403,7 +371,7 @@
     },
     {
       "id": "itunes:6792889537",
-      "title": "Queen — Another One Bites The Dust (Live in Budapest)",
+      "title": "Queen — We Are The Champions (Live in Budapest)",
       "releaseDate": "2026-10-30",
       "genre": "Rock",
       "status": "Already Dropped",
@@ -570,6 +538,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:e5ab0ea7-8817-4d20-b8aa-e6350417025a",
+      "title": "Polo G — Still Standing",
+      "releaseDate": "2026-10-09",
+      "genre": "Rap",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6818617894",
       "title": "Beach Weather — New Aesthetic",
       "releaseDate": "2026-10-08",
@@ -694,102 +670,6 @@
       "title": "Billy Joel — Turnstiles (50th Anniversary Edition)",
       "releaseDate": "2026-09-29",
       "genre": "Rock",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6790547272",
-      "title": "Gavin Adcock — 18",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6790547272",
-      "title": "Gavin Adcock — Dancin’ In The Flames",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6819413731",
-      "title": "Gavin Adcock — Dancing In The Flames",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6790547272",
-      "title": "Gavin Adcock — Dreamer",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6790547272",
-      "title": "Gavin Adcock — Every Other Heartbreak",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6790547272",
-      "title": "Gavin Adcock — Get A Grip",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6790547272",
-      "title": "Gavin Adcock — Holes In The Boat",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6790547272",
-      "title": "Gavin Adcock — Mama Never Liked You",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6819413731",
-      "title": "Gavin Adcock — Mama Never Liked You Anyway",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6819413731",
-      "title": "Gavin Adcock — Most Wanted",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6790547272",
-      "title": "Gavin Adcock — Strangers In A Bar",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6790547272",
-      "title": "Gavin Adcock — Thing For You",
-      "releaseDate": "2026-09-28",
-      "genre": "Country",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     }
