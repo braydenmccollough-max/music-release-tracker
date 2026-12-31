@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:58:59.801Z",
+  "updatedAt": "2026-12-31T20:55:24.390Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 85,
+    "releaseCount": 80,
     "genres": [
       "Rap",
       "Rock",
@@ -82,6 +82,14 @@
       "source": "iTunes Search API"
     },
     {
+      "id": "musicbrainz:367d08f1-de67-48a1-8cd7-8feb88db08c1",
+      "title": "Doe Boy — 06 Cleveland",
+      "releaseDate": "2026-12-11",
+      "genre": "Rap",
+      "status": "Already Dropped",
+      "source": "MusicBrainz"
+    },
+    {
       "id": "itunes:6843158074",
       "title": "Night Ranger — Feliz Navidad (Live)",
       "releaseDate": "2026-12-07",
@@ -114,14 +122,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "itunes:6834448511",
-      "title": "Pearl Jam — Black (Live 2016)",
-      "releaseDate": "2026-12-01",
-      "genre": "Grunge",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
       "id": "itunes:6835969610",
       "title": "Billy Joel — Holidays",
       "releaseDate": "2026-11-27",
@@ -136,14 +136,6 @@
       "genre": "Reggae",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:3e9ce240-ab4c-4267-a343-dce37db0417f",
-      "title": "Billy Joel — Summer, Highland Falls (alternate acoustic version)",
-      "releaseDate": "2026-11-20",
-      "genre": "Rock",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6835250277",
@@ -162,8 +154,8 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "musicbrainz:4d1de2e6-1f81-40bd-ad60-cc44c74844b1",
-      "title": "Vincent Mason — Something to Lose (live acoustic)",
+      "id": "musicbrainz:a805cf88-7b0a-437b-99a4-cfd5d097a01c",
+      "title": "Ella Langley — Here Then We're Gone",
       "releaseDate": "2026-11-13",
       "genre": "Country",
       "status": "Already Dropped",
@@ -403,7 +395,7 @@
     },
     {
       "id": "itunes:6792889537",
-      "title": "Queen — We Are The Champions (Live in Budapest)",
+      "title": "Queen — We Will Rock You (Live in Budapest)",
       "releaseDate": "2026-10-30",
       "genre": "Rock",
       "status": "Already Dropped",
@@ -432,22 +424,6 @@
       "genre": "Americana",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:2bea6396-95e0-4428-95c1-992233a7de75",
-      "title": "Baby Smoove — Late Night Special",
-      "releaseDate": "2026-10-22",
-      "genre": "Rap",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
-      "id": "musicbrainz:904e9dfc-43b0-42e9-bb5b-7cc21154a015",
-      "title": "Baby Smoove — Love Need Me",
-      "releaseDate": "2026-10-22",
-      "genre": "Rap",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6818585067",
@@ -686,22 +662,6 @@
       "title": "Rebelution — Real Life",
       "releaseDate": "2026-10-02",
       "genre": "Reggae",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6816254463",
-      "title": "Bruno Mars — Dance With Me",
-      "releaseDate": "2026-10-01",
-      "genre": "Pop",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6818059268",
-      "title": "Drake — HABIBTI (FOMO)",
-      "releaseDate": "2026-10-01",
-      "genre": "Rap",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     }
