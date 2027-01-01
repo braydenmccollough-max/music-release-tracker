@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:55:24.390Z",
+  "updatedAt": "2027-01-01T21:19:13.755Z",
   "settings": {
     "dataSources": [
       "iTunes Search API",
@@ -9,7 +9,7 @@
     "lookBackDays": 90,
     "lookAheadDays": 365,
     "trackedArtistCount": 152,
-    "releaseCount": 80,
+    "releaseCount": 63,
     "genres": [
       "Rap",
       "Rock",
@@ -39,6 +39,14 @@
       "releaseDate": "2027-02-05",
       "genre": "Alternative",
       "status": "Upcoming",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6793558146",
+      "title": "Nicholas Jamerson — Hum Of The Machine",
+      "releaseDate": "2027-01-01",
+      "genre": "Americana",
+      "status": "New",
       "source": "iTunes Search API"
     },
     {
@@ -80,14 +88,6 @@
       "genre": "Rock",
       "status": "Already Dropped",
       "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:367d08f1-de67-48a1-8cd7-8feb88db08c1",
-      "title": "Doe Boy — 06 Cleveland",
-      "releaseDate": "2026-12-11",
-      "genre": "Rap",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
     },
     {
       "id": "itunes:6843158074",
@@ -146,26 +146,18 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "itunes:6829855293",
-      "title": "Stereophonics — Maybe Tomorrow",
-      "releaseDate": "2026-11-20",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "musicbrainz:a805cf88-7b0a-437b-99a4-cfd5d097a01c",
-      "title": "Ella Langley — Here Then We're Gone",
-      "releaseDate": "2026-11-13",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "MusicBrainz"
-    },
-    {
       "id": "itunes:6781405825",
       "title": "Waylon Jennings — Diamonds",
       "releaseDate": "2026-11-13",
       "genre": "Country",
+      "status": "Already Dropped",
+      "source": "iTunes Search API"
+    },
+    {
+      "id": "itunes:6812412381",
+      "title": "U2 — Can’t Stop Us Now",
+      "releaseDate": "2026-11-12",
+      "genre": "Alternative",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     },
@@ -203,14 +195,6 @@
     },
     {
       "id": "itunes:6801587846",
-      "title": "George Michael — A Different Corner (Live in Paris, 1988)",
-      "releaseDate": "2026-11-06",
-      "genre": "Pop",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6801587846",
       "title": "George Michael — Careless Whisper (Live in Paris, 1988)",
       "releaseDate": "2026-11-06",
       "genre": "Pop",
@@ -228,14 +212,6 @@
     {
       "id": "itunes:6801587846",
       "title": "George Michael — Faith (Live in Paris, 1988)",
-      "releaseDate": "2026-11-06",
-      "genre": "Pop",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6801587846",
-      "title": "George Michael — Hard Day (Live in Paris, 1988)",
       "releaseDate": "2026-11-06",
       "genre": "Pop",
       "status": "Already Dropped",
@@ -386,22 +362,6 @@
       "source": "iTunes Search API"
     },
     {
-      "id": "itunes:6792889537",
-      "title": "Queen — Bohemian Rhapsody (Live in Budapest)",
-      "releaseDate": "2026-10-30",
-      "genre": "Rock",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6792889537",
-      "title": "Queen — We Will Rock You (Live in Budapest)",
-      "releaseDate": "2026-10-30",
-      "genre": "Rock",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
       "id": "itunes:6825689288",
       "title": "Jason Derulo — MOVE LIKE THAT",
       "releaseDate": "2026-10-27",
@@ -444,14 +404,6 @@
     {
       "id": "itunes:6802463557",
       "title": "David Allan Coe — Roll Me a Smoke",
-      "releaseDate": "2026-10-16",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6802463557",
-      "title": "David Allan Coe — Take This Job and Shove It",
       "releaseDate": "2026-10-16",
       "genre": "Country",
       "status": "Already Dropped",
@@ -574,94 +526,6 @@
       "title": "Pitbull — PITCOIN",
       "releaseDate": "2026-10-08",
       "genre": "Pop",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6818617894",
-      "title": "Beach Weather — New Aesthetic",
-      "releaseDate": "2026-10-02",
-      "genre": "Alternative",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6818209777",
-      "title": "Drake — Classic PT2",
-      "releaseDate": "2026-10-02",
-      "genre": "Rap",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6799280805",
-      "title": "Flatland Cavalry — Cinnamon Sugar (It’s Love)",
-      "releaseDate": "2026-10-02",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6799280805",
-      "title": "Flatland Cavalry — Hard Lessons",
-      "releaseDate": "2026-10-02",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6799280805",
-      "title": "Flatland Cavalry — Heartstrings",
-      "releaseDate": "2026-10-02",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6799280805",
-      "title": "Flatland Cavalry — One More Song",
-      "releaseDate": "2026-10-02",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6799280805",
-      "title": "Flatland Cavalry — Strangers & Angels",
-      "releaseDate": "2026-10-02",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6799280805",
-      "title": "Flatland Cavalry — Work of Heart - Heartstrings",
-      "releaseDate": "2026-10-02",
-      "genre": "Country",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6798342679",
-      "title": "Judas Priest — Sad Wings of Destiny (50th Anniversary Remixed & Remastered)",
-      "releaseDate": "2026-10-02",
-      "genre": "Metal",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6798331445",
-      "title": "Judas Priest — Sad Wings of Destiny (Original 1976 Masters)",
-      "releaseDate": "2026-10-02",
-      "genre": "Metal",
-      "status": "Already Dropped",
-      "source": "iTunes Search API"
-    },
-    {
-      "id": "itunes:6809909624",
-      "title": "Rebelution — Real Life",
-      "releaseDate": "2026-10-02",
-      "genre": "Reggae",
       "status": "Already Dropped",
       "source": "iTunes Search API"
     }
